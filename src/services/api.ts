@@ -1,0 +1,13 @@
+
+import { create } from "axios";
+import { API_BASE_URL } from "../constants/config";
+
+const api = create({
+  baseURL: API_BASE_URL,
+  headers: {
+    "Content-Type": "application/json",
+  },
+  timeout: 15000,
+});
+
+export default api;
